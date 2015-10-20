@@ -16,3 +16,6 @@ IF the output says 'Azure' you are in classic mode, not what you want. If it say
 
 ##Service Fabric Code Sample
 I am re-building and re-testing the Service Fabric sample and will redeploy as soon as possible.
+
+##Azure PowerShell 1.0
+I will be migrating the automation scripts from 0.9.8 to 1.0 over the coming weeks. I will post an update when that update is ready.
