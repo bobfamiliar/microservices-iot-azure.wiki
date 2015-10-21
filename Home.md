@@ -26,7 +26,7 @@ The instructions on testing the Biometrics Dashboard were not included in Chapte
 As long as the BioMax Simulator is running, the dashboard application will continue to retrieve the most recent events by calling the Biometrics API and update the dashboard using SignalR. You should see the three maps update with device locations and the sliders move up and down as the aggregate measurements change over time.
 
 ##Service Fabric Code Sample
-I am re-building and re-testing the Service Fabric sample and will redeploy as soon as possible.
+The ServiceFabric sample is now called RefMService.
 
 ##Azure PowerShell 1.0
 I will be migrating the automation scripts from 0.9.8 to 1.0 over the coming weeks. I will post an update when that update is ready.
