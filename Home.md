@@ -1,5 +1,3 @@
-Welcome to the microservices-iot-azure wiki!
-
 #Release Notes
 ##Azure Mode
 Version 0.9.8 of the Azure PowerShell CmdLets requires you to switch between The Azure (Classic) and Azure Resource Manager (New-Shiny) CmdLet libraries using the 'Switch-AzureMode' CmdLet. This command is being deprecated. In order to avoid sprinkling this deprecated command throughout the scripts, you will need to set the Azure Mode to Azure Resource Manager globally. The scripts will load the classic cmdlets when needed. 
