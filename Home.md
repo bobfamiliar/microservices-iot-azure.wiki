@@ -10,7 +10,7 @@ Close the PowerShell console and restart. Run this command to see what mode you 
 
 >Get-Module
 
-IF the output says 'Azure' you are in classic mode, not what you want. If it says Azure Resource Manager, you are all set.
+If the output says 'Azure' you are in classic mode, not what you want. If it says Azure Resource Manager, you are all set.
 
 ##Testing the Biometrics Dashboard
 
