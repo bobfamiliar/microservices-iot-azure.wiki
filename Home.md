@@ -30,3 +30,6 @@ The ServiceFabric sample is now called RefMService. To test it you will need the
 
 ##Azure PowerShell 1.0
 I will be migrating the automation scripts from 0.9.8 to 1.0 over the coming weeks. I will post an update when that update is ready.
+
+##Hands-On Labs for IoT Hub
+I have added a set of Hands-On Labs that leverage the reference implementation and use modified automation scripts to create a version of the solution that uses IoT Hub. These labs are offered as a 1-day seminar by BlueMetal if you are interested.
