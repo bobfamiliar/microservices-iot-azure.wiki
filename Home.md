@@ -29,7 +29,7 @@ As long as the BioMax Simulator is running, the dashboard application will conti
 The ServiceFabric sample is now called RefMService. To test it you will need the Service Fabric Developer Preview SDK and a running cluster. You will also need to update the RefMController class with your DocumentDb and Redis connection string information.
 
 ##Azure PowerShell 1.0
-I will be migrating the automation scripts from 0.9.8 to 1.0 over the coming weeks. I will post an update when that update is ready.
+I will be migrating the automation scripts from 0.9.8 to 1.0 over the coming weeks. I will post an update when that update is ready. If you are looking for version 0.9.,8, you can download it from here: https://github.com/Azure/azure-powershell/releases/tag/v0.9.8.1-October2015
 
 ##Hands-On Labs for IoT Hub
 I have added a set of Hands-On Labs that leverage the reference implementation and use modified automation scripts to create a version of the solution that uses IoT Hub. These labs are offered as a 1-day seminar by BlueMetal if you are interested.
