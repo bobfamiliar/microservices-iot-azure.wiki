@@ -1,16 +1,8 @@
 #Release Notes
-##Azure Mode
-Version 0.9.8 of the Azure PowerShell CmdLets requires you to switch between The Azure (Classic) and Azure Resource Manager (New-Shiny) CmdLet libraries using the 'Switch-AzureMode' CmdLet. This command is being deprecated. In order to avoid sprinkling this deprecated command throughout the scripts, I have developed the scripts such that you will need to set the Azure Mode to Azure Resource Manager globally. The scripts will then load the classic CmdLets as needed. 
+## Automation Script Updates
+I updated all of the Automation Scripts to use v 1.0.2 of the Azure PowerShell CmdLets. This means that all of the PowerShell commands are not compliant with Azure Resource Manager (ARM). The one exception is the script that deploys the AlarmWorker Cloud Service which uses the Service Management version of the Azure commands.
 
-To set the Azure mode globally, start the PowerShell console as an administrator and run this command.
-
->Switch-AzureMode -Name AzureResourceManager -Global
-
-Close the PowerShell console and restart. Run this command to see what mode you are in:
-
->Get-Module
-
-If the output says 'Azure' you are in classic mode, not what you want. If it says Azure Resource Manager, you are all set.
+IMPORTANT: To use the ARM scripts, you MUST log in using the Login-AzureRMAccount command. The one exception is the the AlarmWorker deployment script. To run that script, you must log in using the Add-AzureAccount command.
 
 ##Testing the Biometrics Dashboard
 
@@ -27,9 +19,6 @@ As long as the BioMax Simulator is running, the dashboard application will conti
 
 ##Service Fabric Code Sample
 The ServiceFabric sample is now called RefMService. To test it you will need the Service Fabric Developer Preview SDK and a running cluster. You will also need to update the RefMController class with your DocumentDb and Redis connection string information.
-
-##Azure PowerShell 1.0
-I will be migrating the automation scripts from 0.9.8 to 1.0 over the coming weeks. I will post an update when that update is ready. If you are looking for version 0.9.8, you can download it from here: https://github.com/Azure/azure-powershell/releases/tag/v0.9.8.1-October2015
 
 ##Hands-On Labs for IoT Hub
 I have added a set of Hands-On Labs that leverage the reference implementation and use modified automation scripts to create a version of the solution that uses IoT Hub. These labs are offered as a 1-day seminar by BlueMetal if you are interested.
