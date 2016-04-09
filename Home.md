@@ -1,4 +1,7 @@
 #Release Notes
+## New Repo Content - 04.09.2016
+I have released a new set of content to support the concepts outlined in the book. The content is organized as a 5 module hands on lab workshop that focuses on automation, microservices and IoT.
+
 ## Automation Script Updates
 I updated all of the Automation Scripts to use v 1.0.2 of the Azure PowerShell CmdLets. This means that all of the PowerShell commands are not compliant with Azure Resource Manager (ARM). The one exception is the script that deploys the AlarmWorker Cloud Service which uses the Service Management version of the Azure commands.
 
